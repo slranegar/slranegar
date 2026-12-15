@@ -41,6 +41,6 @@ I enjoy working across the entire product experience, from early design concepts
 
 ### 📫 Let's Connect
 
-- **LinkedIn:** [https://www.linkedin.com/in/stephanie-ranegar/)
+- **LinkedIn:** https://www.linkedin.com/in/stephanie-ranegar/
  
 
